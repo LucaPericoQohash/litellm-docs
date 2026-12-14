@@ -23,7 +23,7 @@ Choose how to send a skill to Skills Hub.
 | If you want to | Start here |
 | --- | --- |
 | Upload a ZIP or import a public repository once | [Use the dashboard](./skills_gateway/dashboard.md#upload-a-skill) |
-| Run your security checks and sync changes automatically after each merge | [Set up GitHub Actions](./skills_gateway/github.md) or [set up GitLab CI/CD](./skills_gateway/gitlab.md) |
+| Run your security checks and sync changes automatically after each merge | [Set up GitHub Actions](./skills_gateway/github.md#set-up-github-actions) or [set up GitLab CI/CD](./skills_gateway/gitlab.md) |
 | Publish from a script or an internal service | [Use the Skills Hub API](./skills_gateway/api.md) |
 
 <span id="review-a-submission" />
